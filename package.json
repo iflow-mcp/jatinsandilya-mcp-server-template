@@ -1,11 +1,14 @@
 {
-  "name": "send-email",
+  "name": "@iflow-mcp/jatinsandilya-send-email",
   "version": "1.0.0",
   "main": "index.js",
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "A template MCP server for building custom Model Context Protocol servers",
+  "bin": {
+    "iflow-mcp-jatinsandilya-send-email": "./build/index.js"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.5.0",
     "minimist": "^1.2.8",
